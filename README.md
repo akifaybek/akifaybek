@@ -1,8 +1,21 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Tech Banner">
+</p>
+
 <h1 align="center">Hi there, I'm Akif 👋</h1>
 <h3 align="center">Web3 Builder | Blockchain Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=435&lines=Building+the+future+of+Web3;Developing+on+Stellar;Creating+Decentralized+Apps" alt="Typing SVG" />
+</p>
+
+---
+
+### 🏆 GitHub Trophies
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=akifaybek&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="Akif's Trophies" />
+  </a>
 </p>
 
 ---
@@ -41,6 +54,30 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=akifaybek&theme=tokyonight&hide_border=true" alt="Akif's Contribution Streak" />
 </p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akifaybek&layout=compact&theme=tokyonight&hide_border=true" alt="Akif's Top Languages" />
+</p>
+
+---
+
+### 📫 Connect with me
+
+<p align="center">
+  <a href="mailto:hakifaybek@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://x.com/akifaybek1">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
+  </a>
+  <a href="https://www.linkedin.com/in/akif-aybek/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=akifaybek&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p></p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akifaybek&layout=compact&theme=tokyonight&hide_border=true" alt="Akif's Top Languages" />
 </p>
